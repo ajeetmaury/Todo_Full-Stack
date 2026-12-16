@@ -13,7 +13,7 @@ exports.getTodos = async (req, res) => {
   }
 };
 
-// CREATE todo-data
+// CREATE todo
 exports.createTodo = async (req, res) => {
   try {
     const { title } = req.body;
@@ -35,7 +35,7 @@ exports.createTodo = async (req, res) => {
   }
 };
 
-// UPDATE todo-data
+// UPDATE todo
 exports.updateTodo = async (req, res) => {
   try {
     const { id } = req.params;
@@ -62,7 +62,7 @@ exports.updateTodo = async (req, res) => {
   }
 };
 
-// DELETE todo-data
+// DELETE todo
 exports.deleteTodo = async (req, res) => {
   try {
     const { id } = req.params;
